@@ -75,7 +75,7 @@ def admin_router(admin_ids: frozenset[int]) -> Router:
         await send_lines(message, [
             f"#{row['id']} · {row['state']} · {row['title'] or row['chat_id']}\n"
             f"{show_repeat(row['repeat'])} · {show_time(row['due'], IST)}\n"
-            f"{row['body'][:90]}{f' · {row["error"]}' if row['error'] else ''}"
+            f"{row['body'][:90]}" + (" · " + row["error"] if row["error"] else "")
             for row in rows
         ] or ["No schedules yet. Use /new."])
 
