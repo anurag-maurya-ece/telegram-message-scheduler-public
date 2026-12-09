@@ -1,0 +1,6 @@
+.env*
+.git
+.venv
+.verify-deps
+**/__pycache__
+data

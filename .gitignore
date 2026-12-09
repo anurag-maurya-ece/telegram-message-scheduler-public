@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.venv/
+.verify-deps/
+__pycache__/
+*.py[cod]
+data/

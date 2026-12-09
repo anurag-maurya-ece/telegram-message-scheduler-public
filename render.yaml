@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: telegram-message-scheduler
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: SCHEDULER_SECRET
+        generateValue: true
